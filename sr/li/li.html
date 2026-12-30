@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6eff8">
+  <meta name="description" content="零源机构生日特辑 · 丽丽 LILY 生日快乐：极光星河，为你闪耀">
+  <title>丽丽 LILY · 生日快乐｜零源机构</title>
+  <link rel="icon" type="image/svg+xml" href="../../paper-assets/favicon.svg">
+  <link rel="stylesheet" href="../birthday.css">
+</head>
+<body class="bd bd-li" data-theme="li" data-music="../../paper-assets/audio/sr.mp3" data-birth-month="5" data-birth-day="10">
+  <div class="li-aurora" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+
+  <main class="bd-stage">
+    <header class="bd-top">
+      <a class="bd-back" href="../../index.html">← 回到首页</a>
+      <span class="bd-brand">零源机构 · 生日特辑 · 05 / 10</span>
+    </header>
+
+    <section class="li-hero">
+      <div class="li-portrait"><img src="../../paper-assets/img/lili.jpg" alt="丽丽的头像"></div>
+      <div>
+        <span class="li-overline">AURORA BLOOM · FOR LILY</span>
+        <h1 class="li-title"><span class="li-en">LILY</span><span class="li-cn">丽丽 · 生日快乐</span></h1>
+        <p class="bd-tagline">极光星河 · 为你闪耀</p>
+        <p class="bd-lead">愿你的每一天都如极光绚烂，愿梦想炽热，前路生花。</p>
+        <button class="bd-btn" type="button" data-open-target="#liGarden" data-label-open="点亮这片极光" data-label-close="把极光收进花房">点亮这片极光</button>
+      </div>
+    </section>
+
+    <section class="li-garden" id="liGarden" aria-live="polite">
+      <div class="petal-layer" aria-hidden="true"></div>
+      <div class="li-letter">
+        <span class="li-label">BIRTHDAY BLOOM · 致 LILY</span>
+        <p>愿你的每一天都如极光绚烂，</p>
+        <p>愿梦想炽热，前路生花。</p>
+        <span class="li-sign">「Zero · 零号」<br>永远自由，永远闪耀。</span>
+      </div>
+      <div class="li-blooms" aria-hidden="true">
+        <span class="bloom b1"></span><span class="bloom b2"></span><span class="bloom b3"></span><span class="bloom b4"></span>
+      </div>
+    </section>
+
+    <section class="li-traits">
+      <div class="li-trait glass-dark"><span class="icon" aria-hidden="true">✿</span><h3>势如破竹</h3><p>所有野心都配得上万丈光芒，直冲云霄。</p></div>
+      <div class="li-trait glass-dark"><span class="icon" aria-hidden="true">♪</span><h3>自由旋律</h3><p>生活是狂想曲，你永远是领衔主唱。</p></div>
+      <div class="li-trait glass-dark"><span class="icon" aria-hidden="true">↑</span><h3>无限上升</h3><p>才华与好运叠加，年度MVP非你莫属！</p></div>
+      <div class="li-trait glass-dark"><span class="icon" aria-hidden="true">♥</span><h3>热爱永燃</h3><p>你所热爱的就是你的生活，每一天都滚烫。</p></div>
+    </section>
+
+    <div class="li-count-wrap">
+      <div class="bd-count">
+        <span class="count-label">下一场极光 · 生日专属庆典计时器</span>
+        <div class="count-row"><b data-cd="d">--</b><small>天</small><b data-cd="h">--</b><small>时</small><b data-cd="m">--</b><small>分</small><b data-cd="s">--</b><small>秒</small></div>
+      </div>
+    </div>
+
+    <footer class="bd-foot">
+      <span>新的一岁，自由、热烈、闪闪发光。</span>
+      <span class="sign">ZERO零号 · 零源机构</span>
+    </footer>
+  </main>
+
+  <button class="bd-music" id="musicBtn" type="button" aria-label="播放生日音乐" aria-pressed="false">
+    <span class="ico" id="musicIcon" aria-hidden="true">♪</span><span id="musicLabel">播放音乐</span>
+  </button>
+  <script src="../birthday.js"></script>
+</body>
+</html>

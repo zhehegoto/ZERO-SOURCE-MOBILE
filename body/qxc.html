@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f2ec">
+  <meta name="description" content="零源机构 ZERO‑SOURCE 群相册 — 每一张照片，都是时光的碎片">
+  <title>群相册 · 零源机构</title>
+  <link rel="icon" type="image/svg+xml" href="../paper-assets/favicon.svg">
+  <link rel="stylesheet" href="../paper-assets/font-awesome/css/font-awesome.min.css">
+  <link rel="stylesheet" href="../paper-assets/wtfk.css">
+  <link rel="stylesheet" href="../css/paper.css">
+</head>
+<body data-page="album" data-root="../" data-solid-header="true">
+  <main id="main">
+    <section class="page-hero" aria-labelledby="albumTitle">
+      <div class="container">
+        <div class="reveal">
+          <div class="overline"><span>MEMORY</span><span class="rule"></span><span>群相册</span></div>
+          <h1 id="albumTitle">详情请看-页脚-隐私政策-05群相册</h1>
+          <p class="lead">每一张照片，都是时光的碎片。</p>
+          <div class="hero-line" aria-hidden="true"></div>
+        </div>
+        <div class="album-toolbar reveal">
+          <span class="album-count">ARCHIVE · 118 SLOTS</span>
+          <span class="album-note">点击任意碎片查看详情 · 支持 ← → 切换 · Esc 关闭</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 26px" aria-label="照片列表">
+      <div class="container">
+        <div class="album-wall" id="albumWall" aria-live="polite"></div>
+        <div class="album-more">
+          <button class="btn btn-ghost" id="loadMoreBtn" type="button">
+            <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+            拾起更多记忆
+          </button>
+          <div class="album-loading" id="albumLoading">正在翻找...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="照片查看" aria-hidden="true">
+    <span class="lb-count" data-lb-count>01 / 15</span>
+    <button class="lb-close" type="button" data-lb-close aria-label="关闭照片查看">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <button class="lb-btn lb-prev" type="button" data-lb-prev aria-label="上一张">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>
+    </button>
+    <figure>
+      <img src="" alt="">
+      <div class="lb-empty" aria-hidden="true">
+        <span>这张碎片还在路上</span>
+        <small>其余回忆仍在整理中，编号和位置都保留着。</small>
+      </div>
+      <figcaption><strong></strong><span></span></figcaption>
+    </figure>
+    <button class="lb-btn lb-next" type="button" data-lb-next aria-label="下一张">
+      <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <script src="../js/paper.js"></script>
+  <script src="../paper-assets/wtfk.js"></script>
+</body>
+</html>
